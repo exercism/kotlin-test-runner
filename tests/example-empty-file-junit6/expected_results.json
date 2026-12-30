@@ -1,5 +1,9 @@
 {
-  "version": 2,
+  "features": {
+    "tests": [
+      "results_per_test"
+    ]
+  },
   "status": "error",
   "message": "[ERROR] file://src/test/kotlin/LeapTest.kt:43:54 Unresolved reference 'Year'.\n[ERROR] file://src/test/kotlin/LeapTest.kt:45:57 Unresolved reference 'Year'.",
   "tests": []
