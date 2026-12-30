@@ -1,5 +1,9 @@
 {
-  "version": 2,
+  "features": {
+    "tests": [
+      "results_per_test"
+    ]
+  },
   "status": "error",
   "message": "[ERROR] file://src/main/kotlin/Leap.kt:1:6 Syntax error: Expecting a top level declaration.\n[ERROR] file://src/main/kotlin/Leap.kt:1:14 Syntax error: Expecting a top level declaration.\n[ERROR] file://src/main/kotlin/Leap.kt:1:18 Syntax error: Expected annotation identifier after '@'.\n[ERROR] file://src/main/kotlin/Leap.kt:1:19 Syntax error: Expecting a top level declaration.\n[ERROR] file://src/main/kotlin/Leap.kt:1:21 Syntax error: Expecting a top level declaration.\n[ERROR] file://src/main/kotlin/Leap.kt:1:21 Function declaration must have a name.\n[ERROR] file://src/main/kotlin/Leap.kt:1:22 Syntax error: Expecting '}'.",
   "tests": []

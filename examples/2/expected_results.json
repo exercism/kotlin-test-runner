@@ -1,5 +1,9 @@
 {
-  "version": 2,
+  "features": {
+    "tests": [
+      "results_per_test"
+    ]
+  },
   "status": "error",
   "message": "[ERROR] file://privatesrc/main/kotlin/Ex2.kt:[2,5] Unresolved reference: ooops",
   "tests": []

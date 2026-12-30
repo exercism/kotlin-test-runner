@@ -1,8 +1,13 @@
 package exercism.kotlin.autotests.runner.report
 
+/** Features */
+data class Features(
+    val tests: List<String>
+)
+
 /** Report summary */
 data class Report(
-    val version: Int,
+    val features: Features = Features(listOf("results_per_test")),
     val status: Status,
     val message: String?,
     val tests: List<TestEntry>
